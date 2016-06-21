@@ -29,8 +29,7 @@
 | this    | Context 上下文环境    |
 | appkey    | 应用的唯一标识，需要申请    |
 | m    | ClientAuthorizeListener 权限监听    |
-####2.3	Step3 销毁API实例对象
+####Step3 销毁API实例对象
   在程序退出时，注意要释放API对象，避免造成资源泄露。
 释放API对象可以通过mRobot.releaseApi()。释放
 
-<h2 id="5">1.语法示例</h2>
