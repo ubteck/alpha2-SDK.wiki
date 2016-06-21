@@ -78,7 +78,7 @@ mRobot.initActionApi(AlphaActionClientListener);
 ####3.4 舵机控制
 当需要控制舵机时，可以通过以下步骤实现：  
 1. 调用mRobot.initChestSeiralApi();执行初始化相应服务  
-如果需要一次控制全部舵机角度，可以通过以下方式实现：  
+2. 如果需要一次控制全部舵机角度，可以通过以下方式实现：  
 API_EEROR_CODE chest_SendFreeAngle(int[] data, short time);  
 data的下标表示舵机编号，数值则表示角度  
 time表示持续时间，n*20ms。  
