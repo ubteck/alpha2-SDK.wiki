@@ -54,7 +54,9 @@ mRobot.speech_startRecognized("");//开启识别
 mRobot.speech_StartTTS("你好，我叫阿尔法，很高兴认识你。。。。");  
 //指定发音人catherine 播放  
 mRobot.speech_startTTS("你好，我叫阿尔法", "catherine");  
-当TTS播报完成时会调用IClientListene的public void onServerPlayEnd(boolean isEnd)接口。  
+当TTS播报完成时会调用IClientListene的public void onServerPlayEnd(boolean isEnd)接口。    
+停止TTS播报调用speech_StopTTS()  
+
 
 ####3.2 3.2	麦克风功能占用与释放  
 [1]如果第三方应用需要麦克风进行录音功能操作，如汤姆猫应用是一直需要使用麦克风，第三方开发类似功能时候，需要让Robot让出麦克风资源。在第三方使用完麦克风后，让Robot重新占用麦克风。  
