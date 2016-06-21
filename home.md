@@ -47,9 +47,11 @@
  
 <code>public void initOver(){<br />
 		//语音服务对象初始化完成回调 <br />
-mRobot.speech_startRecognized("");//开启识别
-}
-IClientListene :
+mRobot.speech_startRecognized("");//开启识别 <br />
+}<br />
+</code>
+
+IClientListene 关键接口说明如下:
 @Override
 public void onServerCallBack(String text){
 //语音结果识别回调
@@ -58,6 +60,6 @@ public void onServerCallBack(String text){
 public void onServerPlayEnd(boolean isEnd) {
 //  TTS播放结束回调
 }
-</code>
+
 
 
