@@ -1,3 +1,3 @@
 # 目录
 
-* [概述](summary.md)
+* [相关术语](summary.md)
