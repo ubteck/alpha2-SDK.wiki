@@ -146,14 +146,14 @@ writeConfig(Intent intent);
 boolean sendConfig2Server(Intent intent, String packageName, String code);  
 
 ####3.7	获取机器人唯一识别码
-发送获取UUID的请求
-Public void mRobot.requestRobotUUID();
-
+发送获取UUID的请求  
+mRobot.requestRobotUUID();
+  
 监听UUID广播
 filter.addAction(DeveloperAppStaticValue.APP_ROBOT_UUID_INFO);
-
-if (DeveloperAppStaticValue.APP_ROBOT_UUID_INFO.equals(aciton)) {
-		String uuid = intent.getStringExtra("robot_uuid");
+  
+  if(DeveloperAppStaticValue.APP_ROBOT_UUID_INFO.equals(aciton)) {  
+   String uuid = intent.getStringExtra("robot_uuid");  
 }
 
 
