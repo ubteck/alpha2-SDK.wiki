@@ -23,7 +23,7 @@
   [2]将ubtechalpha2robot.jar拷贝到android项目工程的libs目录下。
 #### Step2 配置AndroidManifest.xml
 > AndroidManifest.xml的application标签下加入 
-> meta-data android:name="alpha2_appid" android:value="\0xxxxx"/> ,xxxxx是在开发者平台申请的appkey
+meta-data android:name="alpha2_appid" android:value="\0xxxxx"/> ,xxxxx是在开发者平台申请的appkey
 
 #### Step3 创建API实例对像
   通过Alpha2RobotApi mRobot = new Alpha2RobotApi(this, "appkey",m)<br>
