@@ -63,7 +63,14 @@ public void initOver(){
   //语音服务对象初始化完成，申请麦克风  
   mRobot.speech_SetMIC(true);  
   }  
-  在退出时候释放麦克风资源mRobot.speech_SetMIC(false);
+  在退出时候释放麦克风资源mRobot.speech_SetMIC(false);  
+  
+####3.3	执行动作表功能
+[1]初始化动作表服务对象
+mRobot.initActionApi(AlphaActionClientListener);  
+[2]执行动作mRobot.action_PlayActionName("自我介绍");  
+[3]停止动作表mRobot.action_StopAction();
+
 
 
 
