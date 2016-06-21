@@ -39,4 +39,6 @@
 
 | 参数 | 说明 |
 | -----|:----:|
+| IClientListene    | Alpha2RobotClientListener客户端连接接口的实现，用于识别结果回调与TTS播放完成回调    |
+| ISpeechInitInterface    | ISpeechInitInterface 初始化接口的实现，用于语音初始化完成回调    |
 
