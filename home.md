@@ -77,7 +77,7 @@ mRobot.initActionApi(AlphaActionClientListener);
 
 ####3.4 舵机控制
 当需要控制舵机时，可以通过以下步骤实现：  
-1. 
+1. 调用mRobot.initChestSeiralApi();执行初始化相应服务
 
 
 
