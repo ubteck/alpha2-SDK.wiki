@@ -24,9 +24,8 @@
 #### Step3 配置AndroidManifest.xml
 AndroidManifest.xml的<application>标签下加入 
 <meta-data android:name="alpha2_appid" android:value="\0xxxxx"/> ,xxxxx是在开发者平台申请的appkey，:如下所示.  
-<code><meta-data  
-android:name="alpha2_appid"  
-android:value="\071E2FEACF9EA7A84FF5C04F8D66E4ED3" />
+<code> 
+fdfsdfsdf
 </code>
 
 #### Step2 创建API实例对像
