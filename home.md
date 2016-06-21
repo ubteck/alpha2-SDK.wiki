@@ -56,6 +56,14 @@ mRobot.speech_startTTS("你好，我叫阿尔法", "catherine");
 当TTS播报完成时会调用IClientListene的public void onServerPlayEnd(boolean isEnd)接口。  
 
 ####3.2 3.2	麦克风功能占用与释放  
+[1]如果第三方应用需要麦克风进行录音功能操作，如汤姆猫应用是一直需要使用麦克风，第三方开发类似功能时候，需要让Robot让出麦克风资源。在第三方使用完麦克风后，让Robot重新占用麦克风。  
+[2]可以紧接着上述语音功能初始化，在初始化完成后进行麦克风资源申请，  
+ISpeechInitInterface :  
+public void initOver(){  
+  //语音服务对象初始化完成，申请麦克风  
+  mRobot.speech_SetMIC(true);  
+  }  
+  在退出时候释放麦克风资源mRobot.speech_SetMIC(false);
 
 
 
