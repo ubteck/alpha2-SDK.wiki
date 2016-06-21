@@ -73,7 +73,9 @@ public void initOver(){
 mRobot.initActionApi(AlphaActionClientListener);  
 [2]执行动作mRobot.action_PlayActionName("自我介绍");  
 [3]停止动作表mRobot.action_StopAction();  
-当动作表执行结束时会调用AlphaActionClientListener接口的void onActionStop(String strActionFileName);
+当动作表执行结束时会调用AlphaActionClientListener接口的void onActionStop(String strActionFileName);  
+
+####3.4 舵机控制
 
 
 
