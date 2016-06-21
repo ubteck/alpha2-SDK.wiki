@@ -108,8 +108,24 @@ LED灯包括：眼睛灯和耳朵灯。可以按照如下步骤实现：
    耳朵灯停止闪烁  
    API_EEROR_CODE header_stopEarLED();  
    
-  控制眼睛灯：  
-  
+  控制眼睛灯：    
+  眼睛灯开始闪烁  
+  API_EEROR_CODE header_startEyeLED(int colorType, short upTime,
+				short downTime, short runTime);  
+  /**
+	 * @param colorType
+	 *            1 R, 2 G, 3 B,4 RG,5 RB,6 GB,7 RGB
+	 * @param upTime
+	 *            灯亮的时间
+	 * @param downTime
+	 *            灯灭时间
+	 * @param runTime
+	 *            灯亮+灯灭的时间
+	 */
+
+眼睛灯停止闪烁
+API_EEROR_CODE header_stopEyeLED();
+
 
 
 
