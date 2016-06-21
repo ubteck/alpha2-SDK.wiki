@@ -23,7 +23,7 @@
   [2]将ubtechalpha2robot.jar拷贝到android项目工程的libs目录下。
 #### Step3 配置AndroidManifest.xml
 AndroidManifest.xml的<application>标签下加入 
-<meta-data android:name="alpha2_appid" android:value="\0xxxxx"/> ,xxxxx是在开发者平台申请的appkey，
+<meta-data android:name="alpha2_appid" android:value="\0xxxxx"/> ,xxxxx是在开发者平台申请的appkey，:如下所示.
 <code>
 </code>
 
