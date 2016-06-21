@@ -156,6 +156,10 @@ filter.addAction(DeveloperAppStaticValue.APP_ROBOT_UUID_INFO);
    String uuid = intent.getStringExtra("robot_uuid");  
 }
 
+#第三方开发入口
+[1]第三方应用开发必须依赖于我们的Robot才可以启动，所以启动是一个很重要的入			口，必须符合优必选第三方管理规范。  
+[2]第三方应用，必须注册一个广播，用于监听action为 "com.ubtechinc.closeapp"的广播事件;	在监听到广播事件时候，释放所有资源，假如申请占用了麦克风，则必须先释放麦克风资源mRobot.speech_SetMIC(false)，然后执行mRobot.releaseApi()。
+
 
 
 
