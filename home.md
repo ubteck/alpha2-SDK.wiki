@@ -51,15 +51,17 @@ mRobot.speech_startRecognized("");//开启识别 <br />
 }<br />
 </code>
 
-IClientListene 关键接口说明如下:
-@Override
-public void onServerCallBack(String text){
-//语音结果识别回调
-}
-@Override
-public void onServerPlayEnd(boolean isEnd) {
-//  TTS播放结束回调
-}
+IClientListene 关键接口说明如下: <br />
+<code>
+@Override </code>
+public void onServerCallBack(String text){ </code>
+//语音结果识别回调 </code>
+} </code>
+@Override </code>
+public void onServerPlayEnd(boolean isEnd) { </code>
+//  TTS播放结束回调 </code>
+} </code>
+</code>
 
 
 
