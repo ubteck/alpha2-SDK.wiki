@@ -1,3 +1,3 @@
-# Table of content
+# 目录
 
-* [First Chapter](chapter1.md)
+* [相关术语](terms.md)
