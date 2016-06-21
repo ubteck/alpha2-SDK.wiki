@@ -13,4 +13,4 @@
 #### Step 1导入SDK
   [1]在Eclipse中创建Android项目工程：<br>
   [2]将ubtechalpha2robot.jar拷贝到android项目工程的libs目录下。
-#### 2.2	Step2 创建API实例对像
+#### Step2 创建API实例对像
