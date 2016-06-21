@@ -1,3 +1,3 @@
 # Alpha 2 SDK 开发文档
 
-This file file serves as your book's preface, a great place to describe your book's content and ideas.
+  本文档是开发优必选RobotApi应用程序的用户指南，定义了控制Alpha2 Robot 动作表执行，语音听写，语音合成，语义理解，语法识别功能相关接口的使用说明。
