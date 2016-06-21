@@ -35,7 +35,7 @@
 
 #功能使用
 ####3.1	语音听写功能和TTS功能。
-语义理解功能初始化，初始化语音服务对象, mRobot.initSpeechApi(IClientListene，ISpeechInitInterface);
+语音功能初始化，初始化语音服务对象, mRobot.initSpeechApi(IClientListene，ISpeechInitInterface);
 
 | 参数 | 说明 |
 | -----|:----:|
