@@ -127,23 +127,35 @@ LED灯包括：眼睛灯和耳朵灯。可以按照如下步骤实现：
 API_EEROR_CODE header_stopEyeLED(); 
 
 ####3.6	事件控制
-####3.7.1	读取按钮事件信息  
+####3.6.1	读取按钮事件信息  
 String readButtonEvent(String code);
 
-####3.7.2	发送按钮事件到配置服务端
+####3.6.2	发送按钮事件到配置服务端
 boolean sendButtonEvent2Server(Intent intent, String packageName, String code);
 
-####3.7.3	解析服务端发送的事件，返回事件的index
+####3.6.3	解析服务端发送的事件，返回事件的index
 String parseClickEvent(Intent intent, String packageName);
 
-####3.7.4	读取配置文件
+####3.6.4	读取配置文件
 String[] readConfig(String code);
 
-####3.7.5	写入配置信息
+####3.6.5	写入配置信息
 writeConfig(Intent intent);
 
-####3.7.6	将配置信息发送到服务器
-boolean sendConfig2Server(Intent intent, String packageName, String code);
+####3.6.6	将配置信息发送到服务器
+boolean sendConfig2Server(Intent intent, String packageName, String code);  
+
+####3.7	获取机器人唯一识别码
+发送获取UUID的请求
+Public void mRobot.requestRobotUUID();
+
+监听UUID广播
+filter.addAction(DeveloperAppStaticValue.APP_ROBOT_UUID_INFO);
+
+if (DeveloperAppStaticValue.APP_ROBOT_UUID_INFO.equals(aciton)) {
+		String uuid = intent.getStringExtra("robot_uuid");
+}
+
 
 
 
