@@ -22,11 +22,9 @@
   [1]在Eclipse中创建Android项目工程：<br>
   [2]将ubtechalpha2robot.jar拷贝到android项目工程的libs目录下。
 #### Step3 配置AndroidManifest.xml
-AndroidManifest.xml的<application\>标签下加入 
-<code>
-<meta-data android:name="alpha2_appkey" android:value="\0xxxxx"/>
+> AndroidManifest.xml的application标签下加入 
+> meta-data android:name="alpha2_appid" android:value="\0xxxxx"/> ,xxxxx是在开发者平台申请的appkey
 
-</code>,xxxxx是在开发者平台申请的appkey，
 
 
 #### Step2 创建API实例对像
