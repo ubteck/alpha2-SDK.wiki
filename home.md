@@ -107,7 +107,8 @@ LED灯包括：眼睛灯和耳朵灯。可以按照如下步骤实现：
         
    耳朵灯停止闪烁  
    API_EEROR_CODE header_stopEarLED();  
-
+3. 控制眼睛灯：  
+  
 
 
 
