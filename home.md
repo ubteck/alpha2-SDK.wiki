@@ -48,7 +48,12 @@
 mRobot.speech_startRecognized("");//开启识别  
 就可以执行语音识别功能。需求注意的是：只需要调用一次这个接口，识别结果会通过IClientListene的public void onServerCallBack(String text)接口返回请问结果。  
 
-####3.1.2播放TTS功能
+####3.1.2播放TTS功能  
+//使用默认发音人播放  
+mRobot.speech_StartTTS("你好，我叫阿尔法，很高兴认识你。。。。");  
+//指定发音人catherine 播放  
+mRobot.speech_startTTS("你好，我叫阿尔法", "catherine");
+
 
 
 
