@@ -54,8 +54,9 @@ public void onServerCallBack(String text){
 //语音结果识别回调
 }
 @Override
-public void onServerPlayEnd(boolean isEnd) {<br>
+public void onServerPlayEnd(boolean isEnd) {
 //  TTS播放结束回调
 }
 </code>
+
 
