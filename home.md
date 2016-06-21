@@ -20,4 +20,5 @@
 | -----|:----:|
 | this    | Context 上下文环境    |
 | appkey    | 应用的唯一标识，需要申请    |
-| m    | 应用的唯一标识，需要申请    |
+| m    | ClientAuthorizeListener 权限监听    |
+####2.3	Step3 销毁API实例对象
