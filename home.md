@@ -41,18 +41,10 @@
 | -----|:----:|
 | IClientListene    | Alpha2RobotClientListener客户端连接接口的实现，用于识别结果回调与TTS播放完成回调    |
 | ISpeechInitInterface    | ISpeechInitInterface 初始化接口的实现，用于语音初始化完成回调    |
-
- 当收到ISpeechInitInterface里的initOver()回调时，就可以用语音接口了。
-   
-   ISpeechInitInterface里的接口说明如下:
-<code>
-  public void initOver(){
   
-  //语音服务对象初始化完成回调
-  
-  mRobot.speech_startRecognized("");//开启识别 <br />
-}
-</code>
+  当收到ISpeechInitInterface里的initOver()回调时，就可以用语音接口了。
+####3.1.1启用语音识别
+ 
 
 IClientLis		键接口说明如下: <br />
 <code>
