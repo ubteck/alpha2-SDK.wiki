@@ -17,7 +17,7 @@
 | 语音合成    | 将一段文字转换成声音    |
 | 舵机控制    | 将一帧动作数据发送到机器人    |
 
-#3.集成说明</h2>
+#3.集成说明
 #### Step 1导入SDK
   [1]在Eclipse中创建Android项目工程：<br>
   [2]将ubtechalpha2robot.jar拷贝到android项目工程的libs目录下。
