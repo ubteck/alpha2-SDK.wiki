@@ -87,7 +87,9 @@ public API_EEROR_CODE chest_SendOneFreeAngle(byte id, int angle, short time)；
 id表示舵机编号，angle表示角度值，time表示时间  
 注：  
 角度为250可以让对应的编号的舵机不运动。  
-详细数值查看Alpha2各关节转角范围.xlsx
+详细数值查看Alpha2各关节转角范围.xlsx  
+
+####LED灯控制
 
 
 
