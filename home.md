@@ -76,6 +76,8 @@ mRobot.initActionApi(AlphaActionClientListener);
 当动作表执行结束时会调用AlphaActionClientListener接口的void onActionStop(String strActionFileName);  
 
 ####3.4 舵机控制
+当需要控制舵机时，可以通过以下步骤实现：  
+1. 
 
 
 
