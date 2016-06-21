@@ -124,7 +124,27 @@ LED灯包括：眼睛灯和耳朵灯。可以按照如下步骤实现：
 	 */
 
 眼睛灯停止闪烁  
-API_EEROR_CODE header_stopEyeLED();
+API_EEROR_CODE header_stopEyeLED(); 
+
+####3.6	事件控制
+####3.7.1	读取按钮事件信息  
+String readButtonEvent(String code);
+
+####3.7.2	发送按钮事件到配置服务端
+boolean sendButtonEvent2Server(Intent intent, String packageName, String code);
+
+####3.7.3	解析服务端发送的事件，返回事件的index
+String parseClickEvent(Intent intent, String packageName);
+
+####3.7.4	读取配置文件
+String[] readConfig(String code);
+
+####3.7.5	写入配置信息
+writeConfig(Intent intent);
+
+####3.7.6	将配置信息发送到服务器
+boolean sendConfig2Server(Intent intent, String packageName, String code);
+
 
 
 
