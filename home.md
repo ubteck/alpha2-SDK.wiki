@@ -52,7 +52,8 @@ mRobot.speech_startRecognized("");//开启识别
 //使用默认发音人播放  
 mRobot.speech_StartTTS("你好，我叫阿尔法，很高兴认识你。。。。");  
 //指定发音人catherine 播放  
-mRobot.speech_startTTS("你好，我叫阿尔法", "catherine");
+mRobot.speech_startTTS("你好，我叫阿尔法", "catherine");  
+当TTS播报完成时会调用IClientListene的public void onServerPlayEnd(boolean isEnd)接口。
 
 
 
