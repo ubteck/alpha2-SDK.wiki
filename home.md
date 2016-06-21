@@ -21,21 +21,20 @@
 #### Step 1导入SDK
   [1]在Eclipse中创建Android项目工程：<br>
   [2]将ubtechalpha2robot.jar拷贝到android项目工程的libs目录下。
-#### Step3 配置AndroidManifest.xml
+#### Step2 配置AndroidManifest.xml
 > AndroidManifest.xml的application标签下加入 
 > meta-data android:name="alpha2_appid" android:value="\0xxxxx"/> ,xxxxx是在开发者平台申请的appkey
 
-
-
-#### Step2 创建API实例对像
+#### Step3 创建API实例对像
   通过Alpha2RobotApi mRobot = new Alpha2RobotApi(this, "appkey",m)<br>
 
 | 参数 | 解释 |
 | -----|:----:|
 | this    | Context 上下文环境    |
 | appkey    | 应用的唯一标识，需要申请    |
-| m    | ClientAuthorizeListener 权限监听    |
-####Step3 销毁API实例对象
+| m    | ClientAuthorizeListener 权限监听    |  
+
+####Step4 销毁API实例对象
   在程序退出时，注意要释放API对象，避免造成资源泄露。
 释放API对象可以通过mRobot.releaseApi()。释放
 
