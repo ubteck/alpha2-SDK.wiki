@@ -91,7 +91,21 @@ id表示舵机编号，angle表示角度值，time表示时间
 
 ####3.5 LED灯控制
 LED灯包括：眼睛灯和耳朵灯。可以按照如下步骤实现：  
-1. 调用initHeaderSerialApi()；执行初始化灯控制服务
+1. 调用initHeaderSerialApi()；执行初始化灯控制服务  
+2. 控制耳朵灯：  
+    耳朵灯开始闪烁  
+    API_EEROR_CODE header_startEarLED(short upTime, short downTime, short runTime);  
+    /**
+	 * @param upTime
+	 *            一个周期内灯亮的时间，单位为ms
+	 * @param downTime
+	 *            一个周期内灯灭时间，单位为ms
+	 * @param runTime
+	 *            灯亮+灯灭的总时间(可多个周期)，单位为ms
+	 	*/  
+   耳朵灯停止闪烁  
+   API_EEROR_CODE header_stopEarLED();
+
 
 
 
