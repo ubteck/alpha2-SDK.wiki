@@ -46,7 +46,7 @@
  <br />ISpeechInitInterface里的接口说明如下：<br />
  
 <code>public void initOver(){<br />
-		//语音服务对象初始化完成回调
+		//语音服务对象初始化完成回调 <br />
 mRobot.speech_startRecognized("");//开启识别
 }
 IClientListene :
