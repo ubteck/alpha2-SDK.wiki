@@ -1,8 +1,8 @@
 # 相关术语
   下面是对文档中出现的若干名词的解释说明：
   
-| 术语        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| 术语        | 解释           |
+| ------------- |:-------------:| 
+| 动作表执行      | 执行Alpha2 机器人本身的动作文件 | 
+| col 2 is      | centered      |  
+| zebra stripes | are neat      |  
