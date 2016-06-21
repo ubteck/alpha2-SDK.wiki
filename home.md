@@ -44,6 +44,9 @@
   
   当收到ISpeechInitInterface里的initOver()回调时，就可以用语音接口了。
 ####3.1.1启用语音识别
+当收到ISpeechInitInterface里的initOver()回调时，直接调用  
+mRobot.speech_startRecognized("");//开启识别  
+就可以执行语音识别功能。需求注意的是：只需求调用一次这个接口，识别结果会通过IClientListene的public void onServerCallBack(String text)接口返回请问结果
  
 
 IClientLis		键接口说明如下: <br />
